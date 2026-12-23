@@ -1,0 +1,940 @@
+*{
+    margin: 0;
+}
+*, *:before, *:after{
+        box-sizing: border-box;
+}
+
+nav{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #ffffff;
+  height: 70px;
+  padding: 0 5%;
+  box-shadow: 0px 3px rgba(221, 226, 229, 1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+.left{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.nav-text{
+    color: rgb(78, 77, 77);
+    text-decoration: none;
+    padding: 20px;
+    font-family: 'Inter', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+}
+.nav-text:hover{
+    color: #198754;
+}
+.nav-text:focus{
+    color: green;
+    text-decoration: underline;
+    text-underline-offset: 10px;
+    text-decoration-thickness: 1.9px;
+    font-weight: bold;
+}
+.nav-text:active{
+    color: green;
+    text-decoration: underline;
+    text-underline-offset: 10px;
+    text-decoration-thickness: 1.9px;
+}
+.nav-text-1{
+    color: green;
+    text-decoration: underline;
+    text-underline-offset: 10px;
+    text-decoration-thickness: 1.9px;
+    padding: 20px;
+    font-family: 'Inter', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+}
+.nav-text-1:focus{
+    color: rgb(27, 28, 27);
+    font-weight: bold;
+}
+.nav-text-1:active{
+    color: rgb(24, 25, 24);
+    text-decoration: none;
+}
+.logo{
+    width: 65%;
+}
+.right{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 32px;
+}
+.search-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  max-width: 280px;
+  min-width: 260px;
+  flex-shrink: 0;
+  height: 42px;
+  padding: 0 18px;
+  background-color: #ffffff;
+  border-radius: 999px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(0, 0, 0, 0.04);
+}
+
+.search-icon {
+  color: #555555;
+  flex-shrink: 0;
+}
+
+.search-bar input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 13.5px;
+  color: #212121;
+}
+
+.search-bar input::placeholder {
+  color: #777777;
+  font-weight: 300;
+}
+.right-text i{
+  font-size: 32px; /* Ningalude ishtam pole 28px - 36px vare adjust cheyyam */
+  color: #4e4d4d;
+  cursor: pointer;
+  line-height: 1;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  transition: color 0.2s ease;
+}
+.second-div{
+    display: flex;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    color: white;
+    justify-content: space-between;
+    margin-top: 2.8px;
+    align-items: center;
+    background-color:rgb(38, 56, 48);
+    height: 80px;
+}
+.one{
+    margin-left: 75px;
+}
+.two{
+    margin-right: 110px;
+}
+.know{
+    border-radius: 16px;
+    height: 33px;
+    width: 100px;
+    border: none;
+    font-size: 13px;
+    font-weight:600;
+}
+.sparkles-icon {
+  color: #C6A463;
+}
+.icons{
+    display: flex;
+    align-items: center;
+}
+.Welcome-h5{
+    font-weight:200;
+    margin-bottom: 1px;
+}
+.sing{
+    font-size: 12px;
+    
+}
+.gold{
+    color: #C6A463;
+    font-weight: 500;
+}
+.container{
+    margin-top: 20px;
+}
+#starbucksCarousel .carousel-indicators button {
+    margin: 0;
+}
+.curations-section {
+  padding: 40px 20px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.curations-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.curations-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1e3932;
+  margin: 0 0 28px 0;
+}
+
+.curations-grid {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.curation-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  color: #212121;
+  width: 120px;
+}
+
+.curation-img {
+  width: 108px;
+  height: 108px;
+  border-radius: 50%;
+  overflow: hidden;
+  background-color: #e0e0dc; /* placeholder color until you add images */
+  margin-bottom: 12px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.curation-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.curation-item:hover .curation-img {
+  transform: scale(1.04);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.curation-label {
+  font-size: 13.5px;
+  font-weight: 600;
+  text-align: center;
+  margin: 0;
+  line-height: 1.3;
+}
+.handpicked-section {
+  padding: 40px 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.handpicked-section h2 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #1e3932;
+  margin-bottom: 28px;
+}
+
+.hadipacked-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  width: 115px;
+  cursor: pointer;
+}
+
+.cat-img span {
+  display: block;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin: 0 auto 12px auto;
+  border: 2px solid transparent;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cat-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.hadipacked-item:hover .cat-img span {
+  transform: scale(1.05);
+  border-color: #2D7D4E; /* green border ring on hover */
+}
+
+.cat-img p {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #1e3932;
+  margin: 0;
+  line-height: 1.3;
+}
+.recommended-section {
+  padding: 24px 0;
+}
+
+.fav-recommended-tabs {
+  display: block;
+}
+
+.fav-tab.active {
+  display: inline-block;
+  color: #2D7D4E;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid #1E5631;
+  cursor: pointer;
+}
+
+
+
+
+.rec-card {
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+}
+
+.rec-title {
+  font-size: 14.5px;
+}
+
+.rec-sub {
+  font-size: 11px;
+  color: #777777;
+}
+
+.rec-price {
+  font-size: 15px;
+}
+
+.btn-add-circle {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: #2D7D4E;
+  border: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.btn-add-circle:hover {
+  background-color: #1E5631;
+  transform: scale(1.06);
+}
+
+.slider-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  border: none;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.40);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 5;
+}
+
+.slider-arrow-left {
+  left: 3px;
+}
+
+.slider-arrow-right {
+  right: 3px;
+}
+.min-w-0 {
+  min-width: 0;
+  flex: 1;
+  overflow: hidden;
+}
+/* Left heading ("Learn more about the world of coffee!") */
+.favourites-section-label h2 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1e3932;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+/* Right text ("Discover More") */
+.coffee-header-row h6 {
+  font-size: 13px;
+  font-weight: 600;
+  color: #00754a;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: opacity 0.2s ease;
+}
+
+.coffee-header-row h6:hover {
+  opacity: 0.8;
+  text-decoration: underline;
+}
+/* Section spacing */
+.coffee-world-section {
+  padding: 24px 0;
+}
+
+.coffee-container {
+  width: 100%;
+  max-width: 1320px; /* 1400px and above */
+  margin: 0 auto;
+  padding: 0 12px;
+  box-sizing: border-box;
+}
+
+/* Header Row */
+.coffee-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.coffee-header h2 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 700;
+  color: #1e3932;
+  letter-spacing: -0.02em;
+}
+
+.discover-more {
+  font-size: 13px;
+  font-weight: 600;
+  color: #00754a;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: opacity 0.2s ease;
+}
+
+.discover-more:hover {
+  opacity: 0.8;
+  text-decoration: underline;
+}
+
+/* Banner Card */
+.coffee-banner-card {
+  position: relative;
+  height: 360px;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.coffee-banner-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Dark Gradient Overlay */
+.coffee-banner-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.78) 0%,
+    rgba(0, 0, 0, 0.28) 50%,
+    rgba(0, 0, 0, 0.08) 100%
+  );
+  transition: background 0.3s ease;
+}
+
+.coffee-banner-card:hover .coffee-banner-overlay {
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.86) 0%,
+    rgba(0, 0, 0, 0.38) 55%,
+    rgba(0, 0, 0, 0.15) 100%
+  );
+}
+
+/* Card Content */
+.coffee-banner-content {
+  position: absolute;
+  inset: 0;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.coffee-tag {
+  background-color: #e6edeb;
+  color: #00754a;
+  font-size: 10px;
+  font-weight: 600;
+  padding: 5px 10px;
+  border-radius: 4px;
+}
+
+.coffee-banner-bottom h3 {
+  margin: 0 0 8px 0;
+  font-size: 28px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.coffee-banner-bottom p {
+  margin: 0 0 20px 0;
+  font-size: 14px;
+  color: #f1f1f1;
+  max-width: 550px;
+}
+
+.coffee-learn-btn {
+  background-color: #ffffff;
+  color: #000000;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 10px 60px;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.coffee-learn-btn:hover {
+  background-color: #f2f0eb;
+  transform: translateY(-1px);
+}
+.menu-footer-bottom-kcal {
+  text-align: center;
+  padding-top: 48px;
+  padding-bottom: 48px;
+}
+
+.menu-footer-bottom-kcal p {
+  margin: 0;
+  margin-top: 50px;
+  margin-bottom: 60px;
+  font-size: 14px;
+  line-height: 1.7;
+  color: #3d3d3d;
+  font-weight: 400;
+}
+/* Main Footer Wrapper */
+.sb-footer {
+  background-color: #0e382c;
+  color: #ffffff;
+  padding: 64px 0 32px;
+  font-family: inherit;
+}
+
+/* Flex Grid for Columns */
+.sb-footer-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 24px;
+  padding-bottom: 48px;
+}
+
+.sb-footer-logo img {
+  width: 62px;
+  height: 62px;
+  display: block;
+}
+
+.sb-footer-col {
+  flex: 1 1 140px;
+}
+
+.sb-footer-logo {
+  flex: 0 0 80px;
+}
+
+.sb-footer-col h3 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 20px 0;
+}
+
+.sb-footer-col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sb-footer-col ul li {
+  margin-bottom: 14px;
+}
+
+.sb-footer-col ul li a {
+  color: #e6e6e6;
+  text-decoration: none;
+  font-size: 13px;
+  line-height: 1.5;
+  transition: color 0.2s ease;
+}
+
+.sb-footer-col ul li a:hover {
+  color: #a3d9c3;
+}
+
+/* Social Media Icons */
+.sb-social-links {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.sb-social-links a {
+  color: #ffffff;
+  font-size: 24px;
+  text-decoration: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.sb-social-links a:hover {
+  opacity: 0.8;
+  transform: translateY(-2px);
+}
+
+/* App Store Badges */
+.sb-app-badges {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 0 0 194px;
+}
+
+.sb-app-badges img {
+  width: 194px;
+  height: auto;
+  display: block;
+  border-radius: 6px;
+}
+
+/* Bottom Legal Bar */
+.sb-footer-bottom {
+  border-top: 1px solid #a0a0a0;
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.sb-legal-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.sb-legal-links li {
+  display: flex;
+  align-items: center;
+}
+
+/* Vertical divider line between links */
+.sb-legal-links li:not(:last-child)::after {
+  content: "|";
+  color: #b3b3b3;
+  margin: 0 14px;
+  font-size: 12px;
+}
+
+.sb-legal-links li a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 12px;
+  transition: color 0.2s ease;
+}
+
+.sb-legal-links li a:hover {
+  color: #a3d9c3;
+}
+
+.sb-copyright {
+  margin: 0;
+  font-size: 11px;
+  color: #e6e6e6;
+}
+.coffee-container {
+  width: 100%;
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 12px;
+  box-sizing: border-box;
+}
+
+@media (max-width: 1399.98px) {
+  .coffee-container { max-width: 1140px; }
+}
+
+@media (max-width: 1199.98px) {
+  .coffee-container { max-width: 960px; }
+}
+
+@media (max-width: 991.98px) {
+  .coffee-container { max-width: 720px; }
+}
+
+@media (max-width: 767.98px) {
+  .coffee-container { max-width: 540px; }
+}
+
+/* --- 2. Tablet & Small Laptop (below 992px) --- */
+@media (max-width: 991.98px) {
+  /* Navbar */
+  nav {
+    padding: 0 16px;
+    justify-content: space-between;
+  }
+
+  .nav-text {
+    padding: 10px 8px;
+    font-size: 13px;
+  }
+
+  .right {
+    gap: 16px;
+  }
+
+  .search-bar {
+    max-width: 200px;
+  }
+
+  /* Second-div (Welcome Banner) */
+  .one {
+    margin-left: 24px;
+  }
+
+  .two {
+    margin-right: 24px;
+  }
+
+  /* Hero Carousel */
+  #starbucksCarousel .carousel-item > div.position-relative {
+    padding-left: 130px !important;
+    padding-right: 170px !important;
+  }
+
+  #starbucksCarousel .carousel-item a.btn {
+    padding: 10px 32px !important;
+  }
+
+  /* Footer Tablet Grid */
+  .sb-footer-top {
+    flex-wrap: wrap;
+    gap: 28px;
+  }
+
+  .sb-footer-col {
+    flex: 1 1 30%;
+  }
+
+  .sb-footer-logo,
+  .sb-app-badges {
+    flex: 0 0 100%;
+  }
+
+  .sb-app-badges {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+}
+
+/* --- 3. Mobile Landscape & Large Phones (below 768px) --- */
+@media (max-width: 767.98px) {
+  /* Navbar */
+  nav {
+    height: auto;
+    flex-wrap: wrap;
+    padding: 12px 16px;
+    gap: 12px;
+  }
+
+  .left {
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 6px;
+  }
+
+  .logo {
+    width: 42px;
+    height: 42px;
+  }
+
+  .nav-text {
+    padding: 6px 8px;
+    font-size: 12px;
+  }
+
+  .right {
+    width: 100%;
+    gap: 12px;
+  }
+
+  .search-bar {
+    max-width: 100%;
+    flex: 1;
+  }
+
+  /* Second-div (Welcome Banner) */
+  .second-div {
+    height: auto;
+    padding: 16px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .one,
+  .two {
+    margin: 0;
+  }
+
+  /* Hero Carousel */
+  #starbucksCarousel .carousel-item {
+    height: auto !important;
+    min-height: 220px;
+    padding: 20px 16px 72px 16px;
+  }
+
+  #starbucksCarousel .carousel-item img {
+    display: none;
+  }
+
+  #starbucksCarousel .carousel-item > div.position-relative {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    margin-top: 8px !important;
+  }
+
+  #starbucksCarousel .carousel-item h2 {
+    font-size: 18px !important;
+  }
+
+  #starbucksCarousel .carousel-item p {
+    font-size: 13px !important;
+  }
+
+  #starbucksCarousel .carousel-item a.btn {
+    padding: 10px 28px !important;
+    font-size: 12px !important;
+    margin-right: 16px !important;
+    margin-bottom: 16px !important;
+  }
+
+  #starbucksCarousel .carousel-indicators button {
+    width: 56px !important;
+  }
+
+  /* Handcrafted Curations */
+  .handpicked-section .d-flex {
+    justify-content: center !important;
+    gap: 20px;
+  }
+
+  /* Recommended Carousel Arrows */
+  .slider-arrow {
+    width: 34px;
+    height: 34px;
+  }
+
+  .slider-arrow-left {
+    left: 6px;
+  }
+
+  .slider-arrow-right {
+    right: 6px;
+  }
+
+  /* Disclaimer Text */
+  .menu-footer-bottom-kcal {
+    padding: 32px 16px;
+  }
+
+  /* Footer Mobile Stack */
+  .sb-footer {
+    padding: 40px 16px 24px;
+  }
+
+  .sb-footer-top {
+    flex-direction: column;
+    gap: 28px;
+    padding-bottom: 32px;
+  }
+
+  .sb-footer-col,
+  .sb-footer-logo,
+  .sb-app-badges {
+    flex: 1 1 100%;
+    width: 100%;
+  }
+
+  .sb-app-badges {
+    flex-direction: column;
+  }
+
+  .sb-footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .sb-legal-links {
+    gap: 8px;
+  }
+
+  .sb-legal-links li:not(:last-child)::after {
+    margin: 0 8px;
+  }
+}
+
+/* --- 4. Small Mobile Portrait (below 576px) --- */
+@media (max-width: 575.98px) {
+  .coffee-container {
+    max-width: 100%;
+    padding: 0 16px;
+  }
+
+  .favourites-section-label h2,
+  .coffee-header h2 {
+    font-size: 18px;
+  }
+
+  .discover-more {
+    display: none;
+  }
+
+  .coffee-banner-card {
+    height: 300px;
+  }
+
+  .coffee-banner-bottom h3 {
+    font-size: 20px;
+  }
+
+  .coffee-learn-btn {
+    padding: 8px 36px;
+  }
+}
